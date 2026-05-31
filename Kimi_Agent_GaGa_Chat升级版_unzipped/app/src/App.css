@@ -1,0 +1,26 @@
+/* GaGa Chat - App-specific styles */
+
+/* Ensure full viewport coverage */
+#root {
+  min-height: 100vh;
+  background: #0d0d0d;
+}
+
+/* Prevent text selection on interactive elements */
+button, a {
+  user-select: none;
+}
+
+/* Smooth focus transitions */
+input, textarea, button {
+  transition: all 0.2s ease;
+}
+
+/* Ensure glass panels render correctly */
+.glass, .glass-strong {
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.glass-strong {
+  -webkit-backdrop-filter: blur(20px);
+}
